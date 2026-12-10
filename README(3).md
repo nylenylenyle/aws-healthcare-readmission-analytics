@@ -223,14 +223,6 @@ The repository includes the PySpark script (`python/`), nine Athena SQL scripts 
 
 For more detail, see the [methodology](documentation/methodology.md) and [data dictionary](documentation/data_dictionary.md). 
 
-## Limitations and where I would take this next
-
-The source is historical and limited to selected diabetes-related encounters. It is not a Medicare/Medicaid claims dataset or a nationally representative sample. The recorded `<30` label is an encounter-level outcome, not a CMS risk-standardized measure. The results do not adjust for disease severity, discharge status, repeated patients, or other confounding factors.
-
-Nearly half the source encounters have unknown specialties. The specialty analysis covers 28 eligible groups and 50,892 encounters (50.01% of the full dataset), while the overall comparison uses all encounters. Small subgroup estimates need to be interpreted cautiously.
-
-On the engineering side, the next step would be to isolate individual cleaning runs, separate fallback storage from DataBrew outputs, enforce mapping thresholds, version curated outputs, and add automated tests and orchestration. I would also repeat the benchmark with a larger dataset, interleaved runs, and exact byte statistics. These are proposed improvements, not features already implemented. The static dashboard and aggregate CSV are included; a portable Tableau workbook or published dashboard can be added later.
-
 ## Project inspiration and acknowledgments
 
 This project was adapted from Ria Singh's [End-to-End AWS Healthcare ETL Project Breakdown](https://medium.com/@singhria.0829/end-to-end-aws-healthcare-etl-project-breakdown-66582b2f197b) (February 9, 2026) and [companion repository](https://github.com/ria08/Healthcare-Operations-Analytics-on-AWS-End-to-End-ETL-Pipeline-). I used the layered architecture and hospital KPI use case as a starting point, then extended the workflow with a retained encounter-level table, consolidated transformations, in-pipeline validation and reconciliation exports, prior inpatient utilization analysis, a measured CSV-versus-Parquet experiment, and Tableau reporting. AI assistance was used for coding and troubleshooting; the cloud execution and measured results are documented in this repository.
