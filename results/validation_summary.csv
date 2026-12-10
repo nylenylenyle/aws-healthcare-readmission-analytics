@@ -1,0 +1,2 @@
+"total_encounters","unique_encounters","unique_patients","null_encounter_ids","duplicate_encounter_records","invalid_los","invalid_readmissions","unknown_specialty","unknown_specialty_pct","readmissions_30","specialty_encounters","specialty_readmissions","encounter_count_difference","readmission_count_difference"
+"101766","101766","71518","0","0","0","0","49949","49.08","11357","101766","11357","0","0"

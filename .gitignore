@@ -1,0 +1,26 @@
+# Local source data and extracts
+data/
+*.hyper
+*.tde
+*.twbr
+*.twb
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+credentials.csv
+*.pem
+*.key
+# macOS / editors / Python
+.DS_Store
+__MACOSX/
+._*
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.tmp
