@@ -120,7 +120,7 @@ Each KPI table contains encounter counts, distinct patient counts, average lengt
 
 ## Making sure the transformations did not change the population
 
-A successful job status is not enough to tell me whether the output is correct. A join could duplicate records, a filter could accidentally remove them, or a coded value could be interpreted incorrectly without causing an execution failure.
+A successful job status is not enough to tell me whether the output is correct. A join could duplicate records, a filter could accidentally remove them, a coded value could be interpreted incorrectly without causing an execution failure, etc.
 
 I added checks to the PySpark job for required columns, record counts, null and duplicate encounter IDs, valid readmission labels, length of stay (1–14 days), preservation of source IDs, unique lookup keys, and post-join record counts. Unmatched admission mappings are also logged. I then independently reconciled the curated encounter table against the specialty KPI table using Athena SQL.
 
