@@ -1,6 +1,6 @@
 # Healthcare Operations and Readmission Analytics on AWS
 
-A hospital encounter dataset can tell us a great deal about how patients use healthcare services, how long they stay in the hospital, and which groups are more likely to return. But before any of those questions can be answered, the data needs to be cleaned, interpreted, and checked for accuracy.
+A hospital encounter dataset can tell us a great deal about how patients use healthcare services and reveal patterns with broader implications for public health. Before we can draw meaningful conclusions, however, we need to ensure the underlying data is reliable. With large healthcare datasets, such as Medicare and Medicaid claims from CMS, processing data on a local machine can become increasingly impractical. Cloud infrastructure offers a scalable alternative, making it possible to work with large volumes of data without being constrained by local computing resources.
 
 Coming from a background in healthcare research and SQL-based analytics, I wanted to explore what happens when that entire process is moved into a cloud environment. I built an AWS pipeline using 101,766 historical hospital encounters, starting with raw CSV files and working through data preparation, PySpark transformations, quality checks, SQL analysis, and a Tableau dashboard. I also wanted to understand whether changing the underlying storage format could make analytical queries more efficient without changing their results.
 
