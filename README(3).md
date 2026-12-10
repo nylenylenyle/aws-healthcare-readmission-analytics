@@ -53,7 +53,7 @@ flowchart LR
     G -. logs .-> L[CloudWatch]
 ```
 
-The workflow runs in AWS US East (Ohio). S3 holds the data, DataBrew handles initial cleaning, Glue and PySpark perform the transformations, and Athena queries the resulting files using metadata from the Glue Data Catalog. IAM roles control service access, and CloudWatch captures execution logs. Tableau uses an aggregate CSV exported from Athena; it is not connected to Athena directly. Each stage was run on demand.
+The majority of the workflow for this project runs in AWS. S3 holds the data, DataBrew handles initial cleaning, Glue and PySpark perform the transformations, and Athena queries the resulting files using metadata from the Glue Data Catalog. IAM roles control service access, and CloudWatch captures execution logs. Tableau uses an aggregated CSV exported from Athena. Since I was unable to gain access to Amazon QuickSight, I opted to develop the dashboard in Tableau using exported data rather than a direct connection to Athena. Each stage of the pipeline was run on demand.
 
 ## Keeping the original data intact
 
