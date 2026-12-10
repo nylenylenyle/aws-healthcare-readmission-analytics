@@ -222,9 +222,3 @@ The repository includes the PySpark script (`python/`), nine Athena SQL scripts 
 6. Run `dashboard_export.sql`, download the aggregate CSV, and use it in Tableau with the appropriate `group_type` worksheet filters.
 
 For more detail, see the [methodology](documentation/methodology.md) and [data dictionary](documentation/data_dictionary.md). 
-
-## Project inspiration and acknowledgments
-
-This project was adapted from Ria Singh's [End-to-End AWS Healthcare ETL Project Breakdown](https://medium.com/@singhria.0829/end-to-end-aws-healthcare-etl-project-breakdown-66582b2f197b) (February 9, 2026) and [companion repository](https://github.com/ria08/Healthcare-Operations-Analytics-on-AWS-End-to-End-ETL-Pipeline-). I used the layered architecture and hospital KPI use case as a starting point, then extended the workflow with a retained encounter-level table, consolidated transformations, in-pipeline validation and reconciliation exports, prior inpatient utilization analysis, a measured CSV-versus-Parquet experiment, and Tableau reporting. AI assistance was used for coding and troubleshooting; the cloud execution and measured results are documented in this repository.
-
-Dataset: Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). *Diabetes 130-US Hospitals for Years 1999–2008* [Dataset]. UCI Machine Learning Repository. [DOI: 10.24432/C5230J](https://doi.org/10.24432/C5230J). CC BY 4.0. The original tutorial and its code remain subject to their respective rights.
