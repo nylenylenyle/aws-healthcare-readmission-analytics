@@ -221,7 +221,7 @@ The repository includes the PySpark script (`python/`), nine Athena SQL scripts 
 5. Run the SQL statements individually for validation and healthcare analysis. For benchmarking, replace the S3 locations in the external table definitions with your own bucket, reconcile counts, disable result reuse, and record ten executions per format. Run the final age-level discrepancy check; the expected result is zero rows.
 6. Run `dashboard_export.sql`, download the aggregate CSV, and use it in Tableau with the appropriate `group_type` worksheet filters.
 
-For more detail, see the [methodology](documentation/methodology.md) and [data dictionary](documentation/data_dictionary.md). AWS resources may incur charges; stop unused sessions and remove resources only after saving the relevant evidence. Raw encounter files are not redistributed here.
+For more detail, see the [methodology](documentation/methodology.md) and [data dictionary](documentation/data_dictionary.md). 
 
 ## Limitations and where I would take this next
 
