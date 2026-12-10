@@ -18,7 +18,7 @@ Coming from a background in healthcare research and SQL-based analytics, I wante
 
 ## Understanding the data and the questions
 
-I used the widely used [UCI Diabetes 130-US Hospitals dataset (1999–2008)](https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008), which contains 50 fields covering demographics, admissions, treatments, and recorded readmission outcomes. Each row represents a hospital encounter rather than a unique patient.
+For this project, I worked with the widely used [UCI Diabetes 130-US Hospitals dataset (1999–2008)](https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008), which contains 50 fields covering demographics, admissions, treatments, and recorded readmission outcomes. Each row represents a hospital encounter rather than a unique patient.
 
 I was particularly interested in a few questions:
 
