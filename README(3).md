@@ -88,7 +88,7 @@ With 48 columns remaining after DataBrew, I narrowed the dataset to 15 source fi
 
 The script checks that all 15 fields are present before selecting them, explicitly casts numeric columns, and standardizes categorical values. These transformations make the retained fields easier to work with without changing the column count.
 
-I then added three fields to make the data more useful for analysis:
+I then added three derived fields to make the data more useful for analysis:
 
 - `admission_type`: a descriptive admission label obtained by joining `admission_type_id` to the small reference mapping file using a broadcast left join.
 - `readmitted_30`: a binary indicator equal to 1 for the recorded `<30` outcome and 0 otherwise.
